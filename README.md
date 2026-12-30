@@ -1,4 +1,4 @@
-# ME217 · AI Agent Task Market
+# ME217
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ME217 · AI Agent Task Market is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://me217.com/
+ME217 (Monitor & Evaluate) is a Taiwan-based website security evidence platform for manufacturing suppliers who face ISO/IEC 27001 requirements from customers but have no security staff. It monitors owner-verified public websites for uptime, runs read-only daily security checks (SPF/DMARC, exposed backups and admin panels, exposed personal data, subdomain discovery from certificate logs, malicious list matching), keeps dated records of findings and fixes, writes AI analysis reports, and maps results to ISO 27001 Annex A controls as downloadable gap tables. Pro members can connect their own AI through a remote MCP server (OAuth 2.1 with PKCE or a read-only bearer key) and webhooks. The same publisher earlier listed an 'AI Agent Task Market' MCP server, which it marked discontinued on 2026-12-23.
+
+**Areas:** Company · Security · Website Monitoring · ISO 27001 · Compliance · Vulnerability Scanning · Supply Chain · MCP
+
+## ME217 on APIs.io
+
+Everything profiled for ME217 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/me217-com/](https://apis.io/providers/me217-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ME217 Website Security MCP Server](https://apis.io/apis/me217-com/me217-website-security-mcp-server/) — Remote MCP server (Streamable HTTP, JSON-RPC at https://me217.com/mcp) that lets a Pro member's own AI read ME217 website-security reports and open risks…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ME217 Authentication](https://apis.io/security/me217-com/me217-com-authentication/)
+- [ME217 Domain Security](https://apis.io/security/me217-com/me217-com-domain-security/)
+- [ME217 Vulnerability Disclosure](https://apis.io/security/me217-com/me217-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [ME217 Scopes](https://apis.io/scopes/me217-com/me217-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ME217 Plans Pricing](https://apis.io/plans/me217-com/me217-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ME217 Rate Limits](https://apis.io/rate-limits/me217-com/me217-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://me217.com/)
+- [Documentation](https://me217.com/connect)
+- [Getting started](https://me217.com/guide)
+- [Pricing](https://me217.com/pricing)
+- [Terms of service](https://me217.com/terms)
+- [Privacy policy](https://me217.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 34.7** — thin · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 37.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 23.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 41.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/me217-com/](https://apis.io/providers/me217-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ME217: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/me217-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
